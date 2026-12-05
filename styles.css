@@ -505,7 +505,10 @@ img { max-width: 100%; }
   text-transform: uppercase;
   padding: 6px 18px;
   border-radius: 100px;
-  white-space: nowrap;
+  width: max-content;
+  max-width: 100%;
+  text-align: center;
+  overflow-wrap: anywhere;
   box-shadow: 0 4px 16px rgba(37,99,235,.45);
 }
 
@@ -665,6 +668,7 @@ img { max-width: 100%; }
   font-weight: 700;
   color: var(--white);
   margin-bottom: 4px;
+  overflow-wrap: anywhere;
 }
 
 .tc-role {
@@ -713,7 +717,7 @@ img { max-width: 100%; }
 /* ========================================================= */
 .edu-grid {
   display: grid;
-  grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+  grid-template-columns: repeat(auto-fit, minmax(min(100%, 250px), 1fr));
   gap: 24px;
 }
 
@@ -822,7 +826,7 @@ img { max-width: 100%; }
 /* ========================================================= */
 .achievements-grid {
   display: grid;
-  grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+  grid-template-columns: repeat(auto-fit, minmax(min(100%, 300px), 1fr));
   gap: 24px;
 }
 
@@ -900,7 +904,7 @@ img { max-width: 100%; }
 /* ========================================================= */
 .skills-layout {
   display: grid;
-  grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+  grid-template-columns: repeat(auto-fit, minmax(min(100%, 300px), 1fr));
   gap: 24px;
 }
 
@@ -1171,6 +1175,9 @@ img { max-width: 100%; }
   .stat-number { font-size: clamp(1.35rem, 6.25vw, 1.9rem); }
   .stat-label { font-size: .63rem; }
   .stat-divider, .hero-scroll-hint { display: none; }
+  .tc-role { overflow-wrap: anywhere; }
+  .timeline-card { padding: 20px 16px; }
+  .tc-header > * { max-width: 100%; }
   .about-cards { grid-template-columns: 1fr 1fr; }
 }
 
@@ -1188,7 +1195,7 @@ img { max-width: 100%; }
 
 .profiles-grid {
   display: grid;
-  grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+  grid-template-columns: repeat(auto-fit, minmax(min(100%, 280px), 1fr));
   gap: 16px;
 }
 
